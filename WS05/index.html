@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmina - Responsive Design</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Responsive Design</h1>
+        <nav class="responsive-nav">
+    <button type="button" class="menu-toggle"
+            aria-expanded="false" aria-controls="nav-list">
+        ☰ Menu
+    </button>
+    <ul class="nav-list" id="nav-list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#photo">Photo</a></li>
+        <li><a href="#screen-size">Media Queries</a></li>
+    </ul>
+</nav>
+    </header>
+    <main>
+        <section id="about">
+            <h2>About Me and My Goals</h2>
+            <div class="responsive-container">
+                <div class="column">
+                    <h3>About Me</h3>
+                    <p>
+                        My name is Cosmina. I study Business Information
+                        Technology at Laurea University of Applied Sciences.
+                    </p>
+                </div>
+                <div class="column">
+                    <h3>My Learning Goals</h3>
+                    <p>
+                        I want to create websites that work well on
+                        computers, tablets, and mobile phones.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section id="photo">
+    <h2>My Photo</h2>
+    <img src="photo.jpeg" alt="Portrait of Cosmina" class="responsive-image">
+</section>
+<section id="screen-size">
+    <h2>Media Queries</h2>
+    <div class="media-query-box">
+        Resize the window to see the effect
+    </div>
+</section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Popescu Cosmina</p>
+    </footer>
+    <script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const navList = document.querySelector(".nav-list");
+    menuButton.addEventListener("click", function () {
+        const isOpen = navList.classList.toggle("open");
+        menuButton.setAttribute("aria-expanded", String(isOpen));
+    });
+</script>
+</body>
+</html>
